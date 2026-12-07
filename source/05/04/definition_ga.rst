@@ -11,7 +11,7 @@ Definition (格子属性の定義)
    :name: ref_definition_ga_example1
    :linenos:
 
-   <Definition valueType="integer" position="node" default="min" />
+   <Definition valueType="integer" position="node" default="min" tooltips="Elevation of each node." />
 
 属性
 -----

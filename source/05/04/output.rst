@@ -11,7 +11,7 @@ Output
    :name: ref_output_example
    :linenos:
 
-   <Output name="depth" caption="Depth">
+   <Output name="depth" caption="Depth" tooltips="Water depth.">
      <Definition valueType="real" position="node" />
    </Output>
 

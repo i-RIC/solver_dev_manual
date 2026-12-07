@@ -11,7 +11,7 @@ Definition (計算条件・境界条件・格子生成条件の定義)
    :name: ref_definition_cc_example1
    :linenos:
 
-   <Definition valueType="integer" default="1" />
+   <Definition valueType="integer" default="1" tooltips="Specify the number of iterations." />
 
 .. code-block:: xml
    :caption: Definition の定義例2

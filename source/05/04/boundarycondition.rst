@@ -11,7 +11,7 @@ BoundaryCondition
    :name: ref_boundarycondition_example
    :linenos:
 
-   <BoundaryCondition name="inflow" caption="In flow" position="node">
+   <BoundaryCondition name="inflow" caption="In flow" position="node" tooltips="Inflow boundary condition.">
      <Item name="discharge" caption="Discharge">
        <Definition valueType="real" default="0" />
      </Item>
