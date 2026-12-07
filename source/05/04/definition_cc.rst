@@ -12,7 +12,7 @@ Example
    :name: ref_definition_cc_example1
    :linenos:
 
-   <Definition valueType="integer" default="1" />
+   <Definition valueType="integer" default="1" tooltips="Specify the number of iterations." />
 
 .. code-block:: xml
    :caption: Example of Definition definition 2
